@@ -82,7 +82,7 @@
 
 ## 🙌 Credits
 
-* **Developed by:** Waqar Maqbool Wani & Inshpreet Kour Mehta
+* **Developed by:** Waqar Maqbool Wani, Inshpreet Kour Mehta & Anjuman Mukhtar
 
 ---
 
